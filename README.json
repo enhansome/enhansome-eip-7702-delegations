@@ -95,7 +95,7 @@
             "id": 491143940,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-27T22:52:12Z",
+            "last_commit": "2026-11-28T12:58:03Z",
             "open_issues": 38,
             "owner": "AmbireTech",
             "repo": "ambire-common",
@@ -126,7 +126,7 @@
             "open_issues": 13,
             "owner": "eth-infinitism",
             "repo": "account-abstraction",
-            "stars": 1944,
+            "stars": 1943,
             "topics": []
           },
           "first_seen": "2026-08-28T23:38:56.639Z"
@@ -302,7 +302,7 @@
             "open_issues": 48,
             "owner": "Vectorized",
             "repo": "solady",
-            "stars": 3400,
+            "stars": 3401,
             "topics": [
               "erc1155",
               "erc20",
@@ -346,7 +346,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:53:20.346Z",
+    "last_updated": "2026-11-28T21:51:11.114Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome EIP-7702 delegation destinations.",
