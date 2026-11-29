@@ -298,8 +298,8 @@
             "id": 514706800,
             "language": "Solidity",
             "license": "MIT",
-            "last_commit": "2026-11-26T14:35:55Z",
-            "open_issues": 48,
+            "last_commit": "2026-11-29T06:34:57Z",
+            "open_issues": 49,
             "owner": "Vectorized",
             "repo": "solady",
             "stars": 3401,
@@ -346,7 +346,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:51:11.114Z",
+    "last_updated": "2026-11-29T21:54:23.574Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome EIP-7702 delegation destinations.",
