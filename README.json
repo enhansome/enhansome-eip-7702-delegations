@@ -95,8 +95,8 @@
             "id": 491143940,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-12-31T11:27:12Z",
-            "open_issues": 39,
+            "last_commit": "2027-01-02T08:09:23Z",
+            "open_issues": 40,
             "owner": "AmbireTech",
             "repo": "ambire-common",
             "stars": 37,
@@ -346,7 +346,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T21:28:27.572Z",
+    "last_updated": "2027-01-02T19:39:42.143Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome EIP-7702 delegation destinations.",
